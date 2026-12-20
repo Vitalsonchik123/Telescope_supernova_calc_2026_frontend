@@ -226,7 +226,7 @@
   color: #6c6c70;
   margin-top: 8px;
   position: relative;
-  padding: 0 6px; /* Небольшой отступ, чтобы крайние цифры не обрезались */
+  padding: 0 6px;
 }
 
 .slider-scale span {
@@ -237,7 +237,6 @@
   white-space: nowrap;
 }
 
-/* Сами черточки над цифрами */
 .slider-scale span::before {
   content: "";
   position: absolute;
@@ -250,7 +249,7 @@
 }
 
 .filter-btn {
-  align-self: center; /* Кнопка по центру */
+  align-self: center;
   padding: 8px 32px;
   background-color: #174B9B;
   color: #ffffff;
@@ -264,4 +263,21 @@
 
 .filter-btn:hover {
   background-color: #0f3a7a;
+}
+
+/* Кнопка «Удалить» на карточке телескопа — синяя, как кнопки нижней панели */
+.btn-delete {
+  background-color: var(--accent-blue) !important;
+  border-color: var(--accent-blue) !important;
+  color: #ffffff !important;
+}
+
+.btn-delete:hover:not(:disabled) {
+  background-color: #0f3a7a !important;
+  border-color: #0f3a7a !important;
+  color: #ffffff !important;
+}
+
+.btn-delete:disabled {
+  opacity: 0.6;
 }

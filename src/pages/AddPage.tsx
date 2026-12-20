@@ -209,7 +209,7 @@ export const AddPage = () => {
 
           {/* Диаметр (обязательно) */}
           <Form.Group className="mb-3">
-            <Form.Label>Диаметр (см)</Form.Label>
+            <Form.Label>Диаметр (см) (опционально)</Form.Label>
             <Form.Control
               type="number"
               value={aperture}
@@ -220,7 +220,6 @@ export const AddPage = () => {
             <Form.Control.Feedback type="invalid">Введите диаметр</Form.Control.Feedback>
           </Form.Group>
 
-          {/* Поле зрения (необязательно) */}
           <Form.Group className="mb-4">
             <Form.Label>Поле зрения (°) (опционально)</Form.Label>
             <Form.Control

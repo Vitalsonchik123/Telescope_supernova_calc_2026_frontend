@@ -117,8 +117,9 @@ export const TelescopeCard: FC<Props> = ({ telescope, onRefresh }) => {
           {/* Кнопка удаления доступна ВСЕМ авторизованным пользователям */}
           {isAuthenticated && (
             <Button
-              variant="danger"
+              variant="light"
               size="sm"
+              className="btn-delete"
               onClick={handleDelete}
               disabled={isDeleting}
               style={{ padding: '2px 8px', fontSize: '12px' }}
